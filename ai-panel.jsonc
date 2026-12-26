@@ -1,0 +1,11 @@
+{
+  "custom/ai-panel": {
+    "exec": "$HOME/.local/bin/ai-panel status",
+    "return-type": "json",
+    "format": "{text}",
+    "interval": 1,
+    "tooltip": true,
+    "on-click": "$HOME/.local/bin/ai-panel choose",
+    "on-click-right": "$HOME/.local/bin/ai-panel usage"
+  }
+}

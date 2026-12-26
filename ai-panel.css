@@ -1,0 +1,13 @@
+window#waybar label#custom-ai-panel.module {
+  color: #65dfc5;
+  padding: 0 5px 0 23px;
+  background-position: left center;
+  background-size: 16px 16px;
+  background-repeat: no-repeat;
+}
+window#waybar label#custom-ai-panel.module.codex { background-image: url("file:///usr/share/pixmaps/chatgpt.png"); }
+window#waybar label#custom-ai-panel.module.claude { background-image: url("file:///usr/share/pixmaps/claude-desktop.png"); }
+window#waybar label#custom-ai-panel.module.antigravity { background-image: url("file:///usr/share/pixmaps/antigravity.png"); }
+window#waybar label#custom-ai-panel.module.warning { color: #f5c542; }
+window#waybar label#custom-ai-panel.module.critical { color: #ff7373; }
+window#waybar label#custom-ai-panel.module.stale { opacity: 0.65; }

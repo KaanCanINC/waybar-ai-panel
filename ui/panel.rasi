@@ -1,0 +1,41 @@
+* {
+    background-color: transparent;
+    text-color: #e3eaff;
+    font: "Adwaita Sans Medium 12";
+    border-color: #383d67;
+}
+window {
+    location: center;
+    anchor: center;
+    width: 418px;
+    border: 1px;
+    border-radius: 23px;
+    background-color: #0a0e1c;
+    padding: 0px;
+}
+mainbox { children: [inputbar,listview]; spacing: 0px; }
+inputbar {
+    children: [prompt];
+    background-image: url("field.png", width);
+    padding: 24px 24px;
+    border: 0px 0px 1px;
+    border-color: #293651;
+}
+prompt { font: "Adwaita Sans Bold 16"; text-color: #f0f5ff; }
+listview { columns: 1; lines: 5; fixed-height: false; dynamic: true; scrollbar: false; spacing: 5px; padding: 12px; }
+element {
+    children: [element-icon,element-text];
+    spacing: 14px;
+    padding: 11px 15px;
+    border: 1px;
+    border-color: transparent;
+    border-radius: 13px;
+    cursor: pointer;
+}
+element selected {
+    background-image: linear-gradient(to right, #143548, #202443, #27204b);
+    border-color: #50629b;
+    text-color: #ffffff;
+}
+element-icon { size: 26px; vertical-align: 0.5; }
+element-text { vertical-align: 0.5; text-color: inherit; }
